@@ -27,4 +27,7 @@ This repository focuses on building basic skills for geospatial Python across ta
 - **View Outputs**: Open any generated map files
 
 ## Repository Structure
-[Brief description of folders and key files]
+- data folder: contains all data needed for this repository
+- Notebooks folder: contains all notebooks needed for GeoPandas, pandas, and Rasterio
+- Src folder: location for implementing fucntions developed from the notebooks
+- Tests folder: use to test your implementation
