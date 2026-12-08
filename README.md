@@ -20,11 +20,11 @@ This repository focuses on building basic skills for geospatial Python across ta
 - Used the Rasterio library to work with raster data
 
 ## How to View / Run
-- **Open the environment** Launch the repository in **GitHub Codespaces**
-- **Explore the notebooks** Open the Jupyter Notebooks ('.ipynb') to review step-by-step data exploration, raster processing, and visualization outputs
-- **Run the Python scripts** Execute the modular scripts from the terminal
-- **Run the test suite** Verify the 'pandas' and 'GeoPandas' functions by running 'pytest'
-- **View Outputs** Open any generated map files
+- **Open the environment**: Launch the repository in **GitHub Codespaces**
+- **Explore the notebooks**: Open the Jupyter Notebooks ('.ipynb') to review step-by-step data exploration, raster processing, and visualization outputs
+- **Run the Python scripts**: Execute the modular scripts from the terminal
+- **Run the test suite**: Verify the 'pandas' and 'GeoPandas' functions by running 'pytest'
+- **View Outputs**: Open any generated map files
 
 ## Repository Structure
 [Brief description of folders and key files]
