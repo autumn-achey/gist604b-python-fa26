@@ -1,35 +1,30 @@
-# GIST 604B – Python for GIS
+# Python GIS and Containerization
 
-Repository for working with tabular, vector, and raster GIS data using Python.
+**Student:** Autumn Achey
+**Course:** GIST 604B – Open Source GIS
+**Module:** M3 - Python GIS and Containerization
+**University of Arizona**
+
+## Project Description
+This repository focuses on building basic skills for geospatial Python across tabular, vector, and raster datasets using pandas, GeoPandas, and Rasterio. This repository also makes use of Jupyter Notebooks to create useable Python scripts. At the end, this project will run a complete raster analyis workflow.
+
+## Tools and Technologies
+- Pandas
+- GeoPandas
+- Rasterio
+- Jupyter Notebook
+
+## What I Did
+- Used the pandas library to work with tabular GIS datasets
+- Used the GeoPandas library to work with spatial vector datasets
+- Used the Rasterio library to work with raster data
+
+## How to View / Run
+- **Open the environment** Launch the repository in **GitHub Codespaces**
+- **Explore the notebooks** Open the Jupyter Notebooks ('.ipynb') to review step-by-step data exploration, raster processing, and visualization outputs
+- **Run the Python scripts** Execute the modular scripts from the terminal
+- **Run the test suite** Verify the 'pandas' and 'GeoPandas' functions by running 'pytest'
+- **View Outputs** Open any generated map files
 
 ## Repository Structure
-
-    .
-    ├── README.md
-    ├── .devcontainer
-    │   ├── devcontainer.json
-    │   ├── Dockerfile
-    ├── data/
-    │   ├── neighborhood_samples.geojson
-    │   ├── temperature_readings.csv
-    │   └── weather_stations.csv
-    ├── notebooks/
-    │   ├── pandas/
-    │   ├── geopandas/
-    │   └── rasterio/
-    ├── src/
-    │   ├── pandas_basics.py
-    │   ├── geopandas_basics.py
-    │   └── download_real_data.py
-    ├── tests/
-    │   ├── test_pandas_basics.py
-    │   └── test_geopandas_basics.py
-    ├── pyproject.toml
-    └── uv.lock
-
-## Notes
-
-- Notebooks are for exploration and learning.
-- Final implementations are in `src/`.
-- Tests validate pandas and GeoPandas functionality.
-- Rasterio work is completed entirely in the notebook.
+[Brief description of folders and key files]
